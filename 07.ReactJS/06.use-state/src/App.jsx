@@ -1,25 +1,19 @@
-import { useState } from "react";
+import Counter from "./components/Counter";
 
 function App() {
-	const [count, setCount] = useState(0);
+	console.log(" App component is running ");
 
-	function increment() {
-		setCount(count + 1);
-	}
 
-	function decrement() {
-		setCount(count - 1);
-	}
 
 	return (
 		<div>
-			<button onClick={increment}>+</button>
+			<Counter />
 
-			<p>{count}</p>
+			<br />
 
-			<button onClick={decrement}>-</button>
+			<Counter />
 		</div>
 	);
 }
 
-export default App
+export default App;
