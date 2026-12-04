@@ -1,22 +1,13 @@
-import { useState } from "react";
+import "../meri-css-file.css";
 
-export default function Counter() {
-	const [num, setNum] = useState(0);
-
-	const increment = () => {
-		setNum(num + 1);
-	};
-
-	const decrement = () => {
-		setNum(num - 1);
-	};
+export default function Counter({ num, increment, decrement }) {
 	return (
-		<>
-			<button onClick={increment}>increment</button>
+		<div className="counter-container">
+			<button onClick={increment}>+</button>
 
 			<span>{num}</span>
 
-			<button onClick={decrement}>decrement</button>
-		</>
+			<button onClick={decrement}>-</button>
+		</div>
 	);
 }

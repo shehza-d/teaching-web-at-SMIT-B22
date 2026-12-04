@@ -1,0 +1,7 @@
+.counter-container {
+	padding: 20px;
+	border: 2px solid red;
+	display: flex;
+	justify-content: center;
+	gap: 15px;
+}
