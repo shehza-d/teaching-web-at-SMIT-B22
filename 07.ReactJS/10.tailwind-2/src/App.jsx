@@ -1,3 +1,4 @@
+import { FaRegSun, FaMoon } from "react-icons/fa";
 import { useState } from "react";
 
 export default function App() {
@@ -5,17 +6,19 @@ export default function App() {
 
 	return (
 		<main className={darkMode ? "dark" : ""}>
-			<div className="text-7xl flex-col gap-10 dark:bg-black dark:text-red-500 bg-red-500 ring-2 ring-green-500  py-8 h-screen flex items-center justify-center">
+			<div className="text-7xl transition duration-500 flex-col gap-10 dark:bg-black dark:text-red-500 bg-red-500 ring-2 ring-green-500  py-8 h-screen flex items-center justify-center">
 				<p>Shehzad</p>
 
 				<button
 					onClick={() => {
 						setDarkMode(!darkMode);
 					}}
-					className="border-2"
+					className="flex items-center gap-2 border-2 p-12 hover:text-blue-500"
 				>
+					{darkMode ? <FaRegSun className="text" /> : <FaMoon />}
 					{darkMode ? "Light" : "Dark"} mode
 				</button>
+				<h1 className="dark:text-white">Hello</h1>
 			</div>
 		</main>
 	);
