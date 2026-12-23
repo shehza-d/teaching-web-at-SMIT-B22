@@ -28,22 +28,22 @@ If anyone wants to get started with React or is planing to work on `NextJs` This
 - [x] CRA vs [Vite.Js](https://youtu.be/KCrXgy8qtjM?si=ebL1k7MO3jLX_DXK) (Build Tools)
 - [x] Introduction to React and how is JSX converted to JavaScript
 - [x] How react works and its virtual DOM
-- [x] Building and deploying/hosting (Netlify, Surge, Firebase)
-- [x] [JSX](https://react.dev/learn/writing-markup-with-jsx) and {[Curly Braces in JSX](https://react.dev/learn/javascript-in-jsx-with-curly-braces)}
+- [x] Building and deploying/hosting (Netlify, Surge, Vercel)
+	- [x] [JSX](https://react.dev/learn/writing-markup-with-jsx) and {[Curly Braces in JSX](https://react.dev/learn/javascript-in-jsx-with-curly-braces)}
 - [x] Creating and managing components
 - [ ] Understanding state and props
 - [x] Conditional rendering
 - [ ] Styling in React with
     - [x] CSS
     - [ ] TailwindCSS (utility-first CSS framework)
-    - [ ] Material-UI (React component library)
+    - [ ] Material-UI/Ant-D (React component library)
 - [ ] Handling events and forms in React
-    - [ ] controlled input
-    - [ ] form submit event
+    - [x] controlled input
+    - [x] form submit event
     - [ ] React Hook Forms
     - [ ] Form validation with Zod
 - [ ] Using hooks for functional components
-    - [ ] UseState
+    - [x] UseState
     - [ ] UseEffect
     - [ ] UseRef
     - [ ] Custom hooks
@@ -56,5 +56,6 @@ If anyone wants to get started with React or is planing to work on `NextJs` This
 - [ ] Best practices and advanced techniques
 - [ ] Framework vs Library [(reference)](https://stackoverflow.com/questions/148746/what-is-the-difference-between-a-framework-and-a-library)
 - [ ] Frameworks for React (why they are needed)
+- [ ] Project Linting and Testing
 
 ## [E-Commerce Figma Design](https://www.figma.com/design/tFKYEH6oPfC1LVGhqisYgg/E-commerce?node-id=0-1&t=xW7yKnygIVKVxvKr-1)
