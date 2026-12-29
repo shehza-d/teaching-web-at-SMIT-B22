@@ -73,9 +73,9 @@ Add this in your `package.json` under scripts for easier deployments:
 
 ```json
 {
-	"scripts": {
-		"deploy": "surge ./dist my-react-app.surge.sh"
-	}
+  "scripts": {
+    "deploy": "surge ./dist my-react-app.surge.sh"
+  }
 }
 ```
 

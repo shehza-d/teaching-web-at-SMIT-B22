@@ -29,26 +29,26 @@ If anyone wants to get started with React or is planing to work on `NextJs` This
 - [x] Introduction to React and how is JSX converted to JavaScript
 - [x] How react works and its virtual DOM
 - [x] Building and deploying/hosting (Netlify, Surge, Vercel)
-	- [x] [JSX](https://react.dev/learn/writing-markup-with-jsx) and {[Curly Braces in JSX](https://react.dev/learn/javascript-in-jsx-with-curly-braces)}
+  - [x] [JSX](https://react.dev/learn/writing-markup-with-jsx) and {[Curly Braces in JSX](https://react.dev/learn/javascript-in-jsx-with-curly-braces)}
 - [x] Creating and managing components
 - [ ] Understanding state and props
 - [x] Conditional rendering
 - [ ] Styling in React with
-    - [x] CSS
-    - [ ] TailwindCSS (utility-first CSS framework)
-    - [ ] Material-UI/Ant-D (React component library)
+  - [x] CSS
+  - [ ] TailwindCSS (utility-first CSS framework)
+  - [ ] Material-UI/Ant-D (React component library)
 - [ ] Handling events and forms in React
-    - [x] controlled input
-    - [x] form submit event
-    - [ ] React Hook Forms
-    - [ ] Form validation with Zod
+  - [x] controlled input
+  - [x] form submit event
+  - [ ] React Hook Forms
+  - [ ] Form validation with Zod
 - [ ] Using hooks for functional components
-    - [x] UseState
-    - [ ] UseEffect
-    - [ ] UseRef
-    - [ ] Custom hooks
-    - [ ] UseMemo
-    - [ ] UseCallback
+  - [x] UseState
+  - [ ] UseEffect
+  - [ ] UseRef
+  - [ ] Custom hooks
+  - [ ] UseMemo
+  - [ ] UseCallback
 - [ ] Working with APIs (useSWR, Axios)
 - [ ] Routing with React Router Dom
 - [ ] Managing global state with ReduxTK

@@ -3,30 +3,29 @@ import { useEffect } from "react";
 import { useState } from "react";
 
 function App() {
-	const [quote, setQuote] = useState("");
+  const [quote, setQuote] = useState("");
 
-	const getQuote = async () => {
-		const API = "https://api.quotable.kurokeita.dev/api/quotes/random";
+  const getQuote = async () => {
+    const API = "https://api.quotable.kurokeita.dev/api/quotes/random";
 
-		const response = await axios(API);
+    const response = await axios(API);
 
-		console.log("Response: ", response.data.quote.content);
+    console.log("Response: ", response.data.quote.content);
 
-		const quoteText = response.data.quote.content;
+    const quoteText = response.data.quote.content;
 
-		setQuote(quoteText);
-	};
+    setQuote(quoteText);
+  };
 
-	useEffect(() => {
-		getQuote();
+  useEffect(() => {
+    getQuote();
+  }, []);
 
-	},[])
-
-	return (
-		<div>
-			<p>{quote}</p>
-		</div>
-	);
+  return (
+    <div>
+      <p>{quote}</p>
+    </div>
+  );
 }
 
 export default App;

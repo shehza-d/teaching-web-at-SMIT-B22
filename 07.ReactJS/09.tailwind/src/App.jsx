@@ -4,6 +4,6 @@ export default function App() {
       <h1 className="text-4xl bg-">Shehzad</h1>
       <h1>Iqbal</h1>
     </div>
-  )
-// nextjs.org class="text-balance text-gray-900 text-copy-18 text-pretty"
+  );
+  // nextjs.org class="text-balance text-gray-900 text-copy-18 text-pretty"
 }

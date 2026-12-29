@@ -37,25 +37,27 @@
 // }
 
 const products = [
-	{ title: "Cabbage", id: 1 },
-	{ title: "Garlic", id: 2 },
-	{ title: "Apple", id: 3 },
+  { title: "Cabbage", id: 1 },
+  { title: "Garlic", id: 2 },
+  { title: "Apple", id: 3 },
 ];
 
 function App() {
-	return (
-		<div>
-			<ul>
-				{products.map((obj) => <li key={obj.id} >{obj.title}</li>)}
-			</ul>
+  return (
+    <div>
+      <ul>
+        {products.map((obj) => (
+          <li key={obj.id}>{obj.title}</li>
+        ))}
+      </ul>
 
-			{/* <ul>
+      {/* <ul>
 				<li>{products[0].title}</li>
 				<li>{products[1].title}</li>
 				<li>{products[2].title}</li>
 			</ul>*/}
-		</div>
-	);
+    </div>
+  );
 }
 
 export default App;

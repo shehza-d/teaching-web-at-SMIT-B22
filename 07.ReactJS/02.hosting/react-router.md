@@ -55,10 +55,10 @@ Add the following scripts to your `package.json`:
 
 ```json
 {
-	"scripts": {
-		"build": "vite build",
-		"deploy": "npm run build && cp dist/index.html dist/200.html && surge dist my-router-app.surge.sh"
-	}
+  "scripts": {
+    "build": "vite build",
+    "deploy": "npm run build && cp dist/index.html dist/200.html && surge dist my-router-app.surge.sh"
+  }
 }
 ```
 
