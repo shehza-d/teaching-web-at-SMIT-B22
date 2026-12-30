@@ -2,15 +2,14 @@
 
 const para = document.querySelector("#show-weather");
 const humidity = document.querySelector("#show-humidity");
-const img = document.querySelector("#weather-icon")
-
+const img = document.querySelector("#weather-icon");
 
 // await ko use karne ky liye functions ko async bana lazmi hy
 async function getWeather(event) {
   try {
     event.preventDefault();
 
-    para.innerHTML = "loading..."
+    para.innerHTML = "loading...";
 
     const city = document.querySelector("#city-input").value;
 
@@ -22,13 +21,13 @@ async function getWeather(event) {
 
     console.log(response);
 
-    img.src = response.data.current.condition.icon
+    img.src = response.data.current.condition.icon;
     para.innerHTML = "Temperature: " + response.data.current.temp_c;
     humidity.innerHTML = "Humidity: " + response.data.current.humidity;
   } catch (err) {
     console.log(err.response.data.error.message);
 
-    humidity.innerHTML = ""
+    humidity.innerHTML = "";
     para.innerHTML = err.response.data.error.message;
   }
 }

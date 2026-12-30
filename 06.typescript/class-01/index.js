@@ -11,7 +11,7 @@
 // age.toString()
 // age.toFixed(2)
 
-let newArray = []
-newArray.push("hello")
-newArray.push(6732)
-newArray.push(true)
+let newArray = [];
+newArray.push("hello");
+newArray.push(6732);
+newArray.push(true);

@@ -17,16 +17,22 @@ function App() {
     setQuote(quoteText);
   };
 
+  console.log("bahar ka console 111111111111111");
+
   useEffect(() => {
     getQuote();
+    console.log("use effect ka code");
   }, []);
+
+  console.log("bahar ka console 2222222222222");
+  getQuote();
 
   return (
     <div>
+      <button onClick={getQuote}>next</button>
       <p>{quote}</p>
     </div>
   );
 }
 
 export default App;
-// "It is better to understand a little than to misunderstand a lot."

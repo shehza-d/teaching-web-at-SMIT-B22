@@ -1,3 +1,7 @@
+@import url("https://fonts.googleapis.com/css2?family=Playwrite+FR+Trad+Guides&display=swap");
 @import "tailwindcss";
 
+* {
+  font-family: "Playwrite FR Trad Guides", cursive;
+}
 /*@custom-variant dark (&:where(.dark, .dark *));*/

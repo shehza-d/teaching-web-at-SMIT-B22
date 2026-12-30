@@ -16,7 +16,7 @@ const createNewUser = async (event) => {
     password: passwordInput.value,
   });
 
-  if(response.error) {
+  if (response.error) {
     // handle error
   } else {
     // account ban gya sahi se
@@ -24,5 +24,5 @@ const createNewUser = async (event) => {
   }
 
   console.log("response: ", response);
-//   console.log("error response: ", response.error.message);
+  //   console.log("error response: ", response.error.message);
 };

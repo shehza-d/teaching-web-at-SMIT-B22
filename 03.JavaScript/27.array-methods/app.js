@@ -42,7 +42,6 @@ const square = function (number) {
 
 console.log(square(3));
 
-
 const result = fruits.filter((element) => {
   let phalaCharacter = element[0];
 

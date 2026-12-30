@@ -10,4 +10,3 @@ let myDate2 = dateFns.formatDistanceToNow(
     addSuffix: true,
   },
 );
-

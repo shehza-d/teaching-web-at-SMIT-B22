@@ -5,7 +5,7 @@
 const input = document.querySelector("#todo-input");
 const ul = document.querySelector("#todo-list");
 
-const todos = []
+const todos = [];
 
 const addTodo = (event) => {
   event.preventDefault(); // page refresh na ho

@@ -2,12 +2,12 @@
 // Best OOP course on Youtube: https://youtube.com/playlist?list=PLnd7R4Mcw3rJicg4QtoI8gFkoefyCLvEq&si=U90LN81aoGM1HPcn
 
 class Student {
-	constructor(name, age) {
-		this.name = name;
-		this.age = age;
+  constructor(name, age) {
+    this.name = name;
+    this.age = age;
 
-		console.log("Constructor chala...");
-	}
+    console.log("Constructor chala...");
+  }
 }
 
 let s1 = new Student("Asim", 25);
@@ -17,15 +17,15 @@ console.log(s1.name);
 console.log(s2.name);
 
 class Car {
-	constructor(model, color, brand) {
-		this.model = model;
-		this.color = color;
-		this.brand = brand;
-	}
+  constructor(model, color, brand) {
+    this.model = model;
+    this.color = color;
+    this.brand = brand;
+  }
 
-	start() {
-		console.log("stuutututututuuu");
-	}
+  start() {
+    console.log("stuutututututuuu");
+  }
 }
 
 // class Bike extends Car {}
